@@ -57,12 +57,21 @@ Following the inverse transformation, an SVPWM (Space Vector Pulse Width Modulat
 
 ### 2.3 Space Vector Pulse Width Modulation (SVPWM)
 
-The reasons for choosing SVPWM control are as follows:
+SVPWM (Space Vector Pulse Width Modulation) is a modulation technique for three-phase inverters that represents the switching combinations of the upper and lower switches as space vectors within a two-phase stationary (alpha, beta) coordinate system. It achieves the desired output by combining active vectors and zero vectors, distributed over time.
 
-1. Improved DC-link voltage utilization (approximately 15.47% higher gain in terms of line-to-line voltage compared to SPWM)
-2. Reduced torque ripple, as well as lower noise and vibration
+- Active vectors: The six switching states excluding 000 and 111.
+(001, 011, 101, 110, 100, 010)
+
+- Zero vectors (null vectors): 000 (all lower switches ON) and 111 (all upper switches ON); in these states, the line-to-line voltage becomes zero, corresponding to the origin in the stationary coordinate system.
+
+1) A signal obtained by adding the active voltage and the reactive voltage; this is referred to as the pole voltage command.
+2) The pure signals flowing through the three phases; these are referred to as the phase voltage commands.
 
 <img width="880" height="416" alt="svpwm_3phase_vector" src="https://github.com/user-attachments/assets/f2d766be-4bac-4bc2-8d36-7c232c6597d2" />
+
+The reasons for choosing SVPWM control are as follows:
+1. Improved DC-link voltage utilization (approximately 15.47% higher gain in terms of line-to-line voltage compared to SPWM)
+2. Reduced torque ripple, as well as lower noise and vibration
 
 <br><img width="590" height="233" alt="image" src="https://github.com/user-attachments/assets/48814cdf-7906-41dc-b59e-e47a51ae5efb" />
 
