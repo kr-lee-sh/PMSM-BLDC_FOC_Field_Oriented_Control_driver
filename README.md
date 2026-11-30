@@ -62,6 +62,8 @@ The reasons for choosing SVPWM control are as follows:
 1. Improved DC-link voltage utilization (approximately 15.47% higher gain in terms of line-to-line voltage compared to SPWM)
 2. Reduced torque ripple, as well as lower noise and vibration
 
+<img width="880" height="416" alt="svpwm_3phase_vector" src="https://github.com/user-attachments/assets/f2d766be-4bac-4bc2-8d36-7c232c6597d2" />
+
 <br><img width="590" height="233" alt="image" src="https://github.com/user-attachments/assets/48814cdf-7906-41dc-b59e-e47a51ae5efb" />
 
 ## 3. Hardware
