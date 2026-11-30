@@ -91,7 +91,7 @@ The control board was designed using KiCad, and the circuit incorporates the fol
 **<br>-3D_MODEL**
 <img width="1099" height="777" alt="KakaoTalk_20261127_153242257_05" src="https://github.com/user-attachments/assets/a5834460-09ba-4758-8fae-c2c0de4e5afd" />
 
-**<br>-Artwork**
+<br>**<br>-Artwork**
 <img width="773" height="625" alt="KakaoTalk_20261127_153242257_06" src="https://github.com/user-attachments/assets/72a7de1c-5803-4d62-a909-3ec4b2adf78a" />
 
 **<br>-schematic**
