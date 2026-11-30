@@ -89,17 +89,17 @@ The control board was designed using KiCad, and the circuit incorporates the fol
 8. Current Sensing
 
 **<br>-3D_MODEL**
-<img width="1099" height="777" alt="KakaoTalk_20261127_153242257_05" src="https://github.com/user-attachments/assets/a5834460-09ba-4758-8fae-c2c0de4e5afd" />
+<br><img width="1099" height="777" alt="KakaoTalk_20261127_153242257_05" src="https://github.com/user-attachments/assets/a5834460-09ba-4758-8fae-c2c0de4e5afd" />
 
-<br>**<br>-Artwork**
-<img width="773" height="625" alt="KakaoTalk_20261127_153242257_06" src="https://github.com/user-attachments/assets/72a7de1c-5803-4d62-a909-3ec4b2adf78a" />
+**<br>-Artwork**
+<br><img width="773" height="625" alt="KakaoTalk_20261127_153242257_06" src="https://github.com/user-attachments/assets/72a7de1c-5803-4d62-a909-3ec4b2adf78a" />
 
 **<br>-schematic**
-<img width="816" height="560" alt="image" src="https://github.com/user-attachments/assets/3fb58d19-41f4-4eb4-9a33-21692131a041" />
+<br><img width="816" height="560" alt="image" src="https://github.com/user-attachments/assets/3fb58d19-41f4-4eb4-9a33-21692131a041" />
 
-<img width="809" height="662" alt="image" src="https://github.com/user-attachments/assets/daa5c751-cee6-4675-aad2-9439b7531a9c" />
+<br><img width="809" height="662" alt="image" src="https://github.com/user-attachments/assets/daa5c751-cee6-4675-aad2-9439b7531a9c" />
 
-<img width="805" height="473" alt="image" src="https://github.com/user-attachments/assets/a1c66394-8b99-47df-aa47-1e06cf47b229" />
+<br><img width="805" height="473" alt="image" src="https://github.com/user-attachments/assets/a1c66394-8b99-47df-aa47-1e06cf47b229" />
 
 ## 4. Magnetic encoder
 - Encoder circuit used<br>
