@@ -69,6 +69,8 @@ SVPWM (Space Vector Pulse Width Modulation) is a modulation technique for three-
 
 <img width="880" height="416" alt="svpwm_3phase_vector" src="https://github.com/user-attachments/assets/f2d766be-4bac-4bc2-8d36-7c232c6597d2" />
 
+[https://github.com/user-attachments/assets/83ac01a5-fa06-4020-bea9-3a9278bc103c](https://github.com/user-attachments/assets/7cc6e418-3e4a-4fff-97e2-3442d70f2eed)
+
 The reasons for choosing SVPWM control are as follows:
 1. Improved DC-link voltage utilization (approximately 15.47% higher gain in terms of line-to-line voltage compared to SPWM)
 2. Reduced torque ripple, as well as lower noise and vibration
